@@ -1,0 +1,73 @@
+This is what the pkl files contain
+
+===== Loading SOL_5m.pkl =====
+Type: <class 'list'>
+Length: 2
+
+--- STRATEGY 0 ---
+{'base_w': 0.11886459112092451,
+ 'btc_w': 0.34334213841741823,
+ 'entry': 0.75,
+ 'f_idx': [0, 6, 1, 3],
+ 'max_scales': 2,
+ 'micro_w': -1.2684874038406972,
+ 'min_hold': 6,
+ 'pref_reg': 'trend',
+ 'reg_conf': 0.32172665088956964,
+ 'scale': 2.469474261097262,
+ 'sl': 3,
+ 'tp': 1.9076192707674426,
+ 'trail': 3.3181440543558187,
+ 'use_micro': 1}
+
+--- STRATEGY 1 ---
+{'base_w': 0.11886459112092451,
+ 'btc_w': 3.422105343781393,
+ 'entry': 0.9,
+ 'f_idx': [0, 6, 1, 3],
+ 'max_scales': 2,
+ 'micro_w': 1.3554444783607629,
+ 'min_hold': 6,
+ 'pref_reg': 'trend',
+ 'reg_conf': 0.32172665088956964,
+ 'scale': 8.337945537332685,
+ 'sl': 3,
+ 'tp': 11.454131897697199,
+ 'trail': 6.427784890795685,
+ 'use_micro': 1}
+
+===== Loading DOGE_5m.pkl =====
+Type: <class 'list'>
+Length: 2
+
+--- STRATEGY 0 ---
+{'base_w': 0.0046339426047983245,
+ 'btc_w': 0.006372477479157368,
+ 'entry': 0.85,
+ 'f_idx': [3, 5, 2, 6, 1, 4, 0],
+ 'max_scales': 1,
+ 'micro_w': -1.3570247263709556,
+ 'min_hold': 6,
+ 'pref_reg': 'trend',
+ 'reg_conf': 0.5251134144856314,
+ 'scale': 0.8370435736885109,
+ 'sl': 3,
+ 'tp': 6.367423352803554,
+ 'trail': 3.3493867982112784,
+ 'use_micro': 0}
+
+--- STRATEGY 1 ---
+{'base_w': 0.0046339426047983245,
+ 'btc_w': 0.006372477479157368,
+ 'entry': 0.74,
+ 'f_idx': [3, 5, 2, 6, 1, 4, 0],
+ 'max_scales': 1,
+ 'micro_w': -1.561757150148153,
+ 'min_hold': 6,
+ 'pref_reg': 'trend',
+ 'reg_conf': 0.5251134144856314,
+ 'scale': 0.6789712063056095,
+ 'sl': 3,
+ 'tp': 9.3,
+ 'trail': 5.397497178060773,
+ 'use_micro': 1}
